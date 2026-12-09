@@ -1,0 +1,13 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ghactions-demo-ghactionstestszw"
+version = "0.0.0"
+description = "Trusted publishing demo from GitHub Actions"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ghademo"]
