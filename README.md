@@ -1,0 +1,1 @@
+# ex-05-06e-trusted-publishing
